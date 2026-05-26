@@ -1,0 +1,2 @@
+◇ injecting env (16) from .env // tip: ⌘ override existing { override: true }
+Backend corriendo en http://localhost:3001

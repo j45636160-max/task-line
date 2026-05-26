@@ -1,0 +1,206 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "texto": "mmmm",
+      "autor_id": 17,
+      "autor_name": "profesor",
+      "autor_avatar_url": "/api/auth/avatar/17",
+      "likes": 1,
+      "like_user_ids": [
+        17
+      ],
+      "create_date": "2026-04-30T23:37:42.719Z",
+      "eliminado": true,
+      "razon_eliminacion": "eliminado por el autor"
+    },
+    {
+      "id": 2,
+      "texto": "saludos, buenas",
+      "autor_id": 17,
+      "autor_name": "profesor",
+      "autor_avatar_url": "/api/auth/avatar/17",
+      "likes": 0,
+      "like_user_ids": [],
+      "create_date": "2026-04-30T23:50:23.317Z",
+      "eliminado": true,
+      "razon_eliminacion": "eliminado por el autor"
+    },
+    {
+      "id": 3,
+      "texto": "nn",
+      "autor_id": 23,
+      "autor_name": "directo",
+      "autor_avatar_url": "/api/auth/avatar/23",
+      "likes": 0,
+      "like_user_ids": [],
+      "create_date": "2026-05-01T04:54:05.810Z",
+      "eliminado": true,
+      "razon_eliminacion": "eliminado por el autor"
+    },
+    {
+      "id": 4,
+      "texto": "nn",
+      "autor_id": 23,
+      "autor_name": "directo",
+      "autor_avatar_url": "/api/auth/avatar/23",
+      "likes": 0,
+      "like_user_ids": [],
+      "create_date": "2026-05-01T04:54:31.418Z",
+      "eliminado": true,
+      "razon_eliminacion": "eliminado por el autor"
+    },
+    {
+      "id": 5,
+      "texto": "mmmmm",
+      "autor_id": 23,
+      "autor_name": "directo",
+      "autor_avatar_url": "http://127.0.0.1:3001/api/auth/avatar/23?v=1777632758225",
+      "likes": 3,
+      "like_user_ids": [
+        23,
+        16,
+        17
+      ],
+      "create_date": "2026-05-01T11:26:57.764Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 6,
+      "texto": ",,,nn",
+      "autor_id": 16,
+      "autor_name": "estudiante",
+      "autor_avatar_url": "/api/auth/avatar/16",
+      "likes": 0,
+      "like_user_ids": [],
+      "create_date": "2026-05-01T11:28:23.732Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 7,
+      "texto": "Holaaa, necesito ayuda",
+      "autor_id": 25,
+      "autor_name": "La kati",
+      "autor_avatar_url": "http://127.0.0.1:3001/api/auth/avatar/25?v=1777986904352",
+      "likes": 0,
+      "like_user_ids": [],
+      "create_date": "2026-05-05T13:15:26.933Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 8,
+      "texto": "[TITLE]heyyyyy\n\nno se",
+      "autor_id": 65,
+      "autor_name": "Leonardo",
+      "autor_avatar_url": "/api/auth/avatar/65",
+      "likes": 0,
+      "like_user_ids": [],
+      "create_date": "2026-05-16T16:53:03.463Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 9,
+      "texto": "[TITLE]Ayuda con tarea\n\nNecesito ayuda con mi tarea de programacion",
+      "autor_id": 65,
+      "autor_name": "Leonardo",
+      "autor_avatar_url": "/api/auth/avatar/65",
+      "likes": 1,
+      "like_user_ids": [
+        65
+      ],
+      "create_date": "2026-05-16T16:59:13.385Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 10,
+      "texto": "[TITLE]h\n\nholaa",
+      "autor_id": 65,
+      "autor_name": "Leonardo",
+      "autor_avatar_url": "/api/auth/avatar/65",
+      "likes": 0,
+      "like_user_ids": [],
+      "create_date": "2026-05-16T23:12:54.268Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "post_id": 1,
+      "texto": "mmm",
+      "autor_id": 17,
+      "autor_name": "profesor",
+      "autor_avatar_url": "/api/auth/avatar/17",
+      "create_date": "2026-04-30T23:37:50.907Z",
+      "eliminado": true,
+      "razon_eliminacion": "eliminado por el autor"
+    },
+    {
+      "id": 2,
+      "post_id": 1,
+      "texto": "klk mamaguevo",
+      "autor_id": 17,
+      "autor_name": "profesor",
+      "autor_avatar_url": "/api/auth/avatar/17",
+      "create_date": "2026-04-30T23:50:40.790Z",
+      "eliminado": true,
+      "razon_eliminacion": "eliminado por el autor"
+    },
+    {
+      "id": 3,
+      "post_id": 5,
+      "parent_comment_id": null,
+      "texto": "mmm,",
+      "autor_id": 23,
+      "autor_name": "directo",
+      "autor_avatar_url": "http://127.0.0.1:3001/api/auth/avatar/23?v=1777632758225",
+      "create_date": "2026-05-01T11:27:04.737Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 4,
+      "post_id": 5,
+      "parent_comment_id": 3,
+      "texto": "mm",
+      "autor_id": 23,
+      "autor_name": "directo",
+      "autor_avatar_url": "http://127.0.0.1:3001/api/auth/avatar/23?v=1777632758225",
+      "create_date": "2026-05-01T11:27:21.494Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 5,
+      "post_id": 5,
+      "parent_comment_id": null,
+      "texto": "kkk",
+      "autor_id": 23,
+      "autor_name": "directo",
+      "autor_avatar_url": "http://127.0.0.1:3001/api/auth/avatar/23?v=1777632758225",
+      "create_date": "2026-05-01T11:27:27.321Z",
+      "eliminado": false,
+      "razon_eliminacion": ""
+    },
+    {
+      "id": 6,
+      "post_id": 5,
+      "parent_comment_id": 3,
+      "texto": "tu dice?",
+      "autor_id": 16,
+      "autor_name": "estudiante",
+      "autor_avatar_url": "/api/auth/avatar/16",
+      "create_date": "2026-05-01T11:28:38.977Z",
+      "eliminado": true,
+      "razon_eliminacion": "eliminado por el autor"
+    }
+  ],
+  "nextPostId": 11,
+  "nextCommentId": 7
+}

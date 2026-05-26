@@ -1,0 +1,20 @@
+{
+    "name": "IPOPSA Admission",
+    "version": "1.0.0",
+    "summary": "Gestion de talleres y solicitudes de aplicacion IPOPSA",
+    "description": "Modulo para registrar talleres y solicitudes vinculadas a maestros responsables.",
+    "author": "IPOPSA",
+    "license": "LGPL-3",
+    "category": "Education",
+    "depends": ["base"],
+    "data": [
+        "security/ir.model.access.csv",
+        "security/ipopsa_rules.xml",
+        "views/ipopsa_taller_views.xml",
+        "views/ipopsa_aplicacion_views.xml",
+        "views/ipopsa_menu.xml",
+        "data/email_template.xml",
+    ],
+    "installable": True,
+    "application": True,
+}

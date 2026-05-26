@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #2BBFA4;
+  --color-primary-deep: #1A9D87;
+  --color-primary-mid: #5CCFB8;
+  --color-primary-light: #A8E4D8;
+  --color-primary-pale: #E4F6F3;
+  --color-accent: #C8930A;
+  --color-accent-light: #F5DFA0;
+  --color-text-dark: #1C2B2A;
+  --color-text-mid: #3D5250;
+  --color-text-muted: #8FADA9;
+  --color-surface: #F0F8F7;
+  --color-bg: #FAFEFE;
+
+  --ink: var(--color-text-dark);
+  --muted: var(--color-text-mid);
+  --accent: var(--color-primary);
+  --accent-soft: color-mix(in srgb, var(--color-primary) 22%, transparent);
+  --surface: var(--color-surface);
+  --border: var(--color-primary-light);
+  --shadow-soft: 0 18px 40px color-mix(in srgb, var(--color-primary-deep) 16%, transparent);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: radial-gradient(circle at 10% 10%, color-mix(in srgb, var(--color-primary) 18%, transparent), transparent 38%),
+    radial-gradient(circle at 90% 20%, color-mix(in srgb, var(--color-accent) 14%, transparent), transparent 42%),
+    var(--color-bg);
+}
+
+.theme-docente {
+  --accent: var(--color-primary);
+  --accent-soft: color-mix(in srgb, var(--color-primary) 22%, transparent);
+}
+
+.theme-estudiante {
+  --accent: var(--color-primary);
+  --accent-soft: color-mix(in srgb, var(--color-primary) 22%, transparent);
+}
+
+.headline {
+  font-family: inherit;
+  letter-spacing: 0.3px;
+}
+
+.surface {
+  background: var(--surface);
+}
+
+.card-detail {
+  position: relative;
+  isolation: isolate;
+}
+
+.card-detail::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 0%, color-mix(in srgb, var(--color-accent) 20%, transparent), transparent 45%);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.card-detail.no-banner-shadow::after {
+  display: none;
+}
+
+.modal-surface {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+.sidebar-shell {
+  position: relative;
+  overflow: hidden;
+}
+
+.sidebar-shell::after {
+  display: none;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-item::before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: transparent;
+  transition: background 0.2s ease;
+}
+
+.nav-item.is-active::before {
+  background: var(--accent);
+}
+
+.role-badge {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--color-primary-light) 40%, transparent);
+}
+
+.empty-state {
+  border-style: dashed;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--color-bg) 90%, transparent),
+    color-mix(in srgb, var(--color-surface) 96%, transparent)
+  );
+}
+
+.empty-illustration {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--color-primary) 24%, transparent),
+    color-mix(in srgb, var(--color-accent) 16%, transparent)
+  );
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+input,
+textarea,
+select {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: color-mix(in srgb, var(--color-primary-deep) 60%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 26%, transparent);
+}
+
+button {
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.text-slate-900,
+.text-slate-800,
+.text-gray-800 {
+  color: var(--color-text-dark) !important;
+}
+
+.text-slate-700,
+.text-slate-600,
+.text-slate-500,
+.text-gray-600,
+.text-gray-500 {
+  color: var(--color-text-mid) !important;
+}
+
+.text-slate-400 {
+  color: var(--color-text-muted) !important;
+}
+
+.bg-slate-50,
+.bg-slate-100 {
+  background-color: var(--color-primary-pale) !important;
+}
+
+.bg-slate-200 {
+  background-color: var(--color-primary-light) !important;
+}
+
+.border-slate-100,
+.border-slate-200,
+.border-gray-200 {
+  border-color: var(--color-primary-light) !important;
+}
+
+.border-slate-300 {
+  border-color: var(--color-primary-mid) !important;
+}
+
+.text-red-700,
+.text-red-600,
+.text-red-500,
+.text-red-400 {
+  color: #C62828 !important;
+}
+
+.bg-red-500 {
+  background-color: #C62828 !important;
+}
+
+.bg-red-100,
+.bg-red-50 {
+  background-color: #FEEAEA !important;
+}
+
+.border-red-500,
+.border-red-400,
+.border-red-300,
+.border-red-200 {
+  border-color: #E07A7A !important;
+}
+
+.text-amber-700 {
+  color: var(--color-accent) !important;
+}
+
+.bg-amber-100 {
+  background-color: var(--color-accent-light) !important;
+}
+
+.text-emerald-800,
+.text-emerald-700,
+.text-emerald-600 {
+  color: var(--color-primary-deep) !important;
+}
+
+.bg-emerald-100 {
+  background-color: var(--color-primary-light) !important;
+}
+
+.bg-emerald-50 {
+  background-color: var(--color-primary-pale) !important;
+}
+
+.border-emerald-200 {
+  border-color: var(--color-primary-mid) !important;
+}

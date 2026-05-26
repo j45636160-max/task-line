@@ -1,0 +1,152 @@
+[
+  {
+    "id": "feed_1779750634485_930",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 35,
+    "assignmentName": "LA PRUEBA OF",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: LA PRUEBA OF",
+    "createdAt": "2026-05-25T23:10:34.485Z"
+  },
+  {
+    "id": "feed_1779723066400_97",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 34,
+    "assignmentName": "CONCHO",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: CONCHO",
+    "createdAt": "2026-05-25T15:31:06.400Z"
+  },
+  {
+    "id": "feed_1779722935091_648",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 33,
+    "assignmentName": "test file fix 2",
+    "teacherName": "Profesor",
+    "message": "Profesor ha publicado una nueva tarea: test file fix 2",
+    "createdAt": "2026-05-25T15:28:55.079Z"
+  },
+  {
+    "id": "feed_1779722797965_601",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 30,
+    "assignmentName": "test no file",
+    "teacherName": "Profesor",
+    "message": "Profesor ha publicado una nueva tarea: test no file",
+    "createdAt": "2026-05-25T15:26:37.965Z"
+  },
+  {
+    "id": "feed_1779681034687_4",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 28,
+    "assignmentName": "YESS",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: YESS",
+    "createdAt": "2026-05-25T03:50:34.687Z"
+  },
+  {
+    "id": "feed_1779680959353_855",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 27,
+    "assignmentName": "YESS",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: YESS",
+    "createdAt": "2026-05-25T03:49:19.353Z"
+  },
+  {
+    "id": "feed_1779364536214_973",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 26,
+    "assignmentName": "1",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: 1",
+    "createdAt": "2026-05-21T11:55:36.214Z"
+  },
+  {
+    "id": "feed_1778732178074_841",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 15,
+    "assignmentName": "mm",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: mm",
+    "createdAt": "2026-05-14T04:16:18.074Z"
+  },
+  {
+    "id": "feed_1778731698153_637",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 14,
+    "assignmentName": "notificacion",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: notificacion",
+    "createdAt": "2026-05-14T04:08:18.153Z"
+  },
+  {
+    "id": "feed_1778730263211_51",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 13,
+    "assignmentName": "ppp",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: ppp",
+    "createdAt": "2026-05-14T03:44:23.211Z"
+  },
+  {
+    "id": "feed_1778203762253_149",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 12,
+    "assignmentName": "holaa",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: holaa",
+    "createdAt": "2026-05-08T01:29:22.253Z"
+  },
+  {
+    "id": "feed_1778123948093_82",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 11,
+    "assignmentName": "Q fuerte",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: Q fuerte",
+    "createdAt": "2026-05-07T03:19:08.093Z"
+  },
+  {
+    "id": "feed_1778029501473_939",
+    "type": "assignment_created",
+    "classId": 31,
+    "assignmentId": 10,
+    "assignmentName": "La historia de el arte Musical.",
+    "teacherName": "Leonardo",
+    "message": "Leonardo ha publicado una nueva tarea: La historia de el arte Musical.",
+    "createdAt": "2026-05-06T01:05:01.473Z"
+  },
+  {
+    "id": "feed_1778019911463_337",
+    "type": "assignment_created",
+    "classId": 27,
+    "assignmentId": 9,
+    "assignmentName": "LAOO",
+    "teacherName": "profesor",
+    "message": "profesor ha publicado una nueva tarea: LAOO",
+    "createdAt": "2026-05-05T22:25:11.462Z"
+  },
+  {
+    "id": "feed_1778019477256_821",
+    "type": "assignment_created",
+    "classId": 27,
+    "assignmentId": 7,
+    "assignmentName": "snm",
+    "teacherName": "profesor",
+    "message": "profesor ha publicado una nueva tarea: snm",
+    "createdAt": "2026-05-05T22:17:57.256Z"
+  }
+]

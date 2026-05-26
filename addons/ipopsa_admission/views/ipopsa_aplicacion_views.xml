@@ -1,0 +1,41 @@
+<odoo>
+  <record id="view_ipopsa_aplicacion_tree" model="ir.ui.view">
+    <field name="name">ipopsa.aplicacion.tree</field>
+    <field name="model">ipopsa.aplicacion</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="apellido"/>
+        <field name="edad"/>
+      </tree>
+    </field>
+  </record>
+
+  <record id="view_ipopsa_aplicacion_form" model="ir.ui.view">
+    <field name="name">ipopsa.aplicacion.form</field>
+    <field name="model">ipopsa.aplicacion</field>
+    <field name="arch" type="xml">
+      <form string="Solicitud de aplicacion">
+        <sheet>
+          <group>
+            <field name="name"/>
+            <field name="apellido"/>
+            <field name="edad"/>
+          </group>
+          <group>
+            <field name="taller_ids" widget="many2many_tags"/>
+          </group>
+          <group>
+            <field name="razones"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <record id="action_ipopsa_aplicacion" model="ir.actions.act_window">
+    <field name="name">Solicitudes</field>
+    <field name="res_model">ipopsa.aplicacion</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+</odoo>

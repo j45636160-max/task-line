@@ -1,0 +1,27 @@
+<odoo>
+  <menuitem
+    id="menu_ipopsa_root"
+    name="IPOPSA Solicitudes"
+    action="action_ipopsa_aplicacion"
+    groups="base.group_user"
+    sequence="15"
+  />
+
+  <menuitem
+    id="menu_ipopsa_aplicaciones"
+    name="Solicitudes"
+    parent="menu_ipopsa_root"
+    action="action_ipopsa_aplicacion"
+    groups="base.group_user"
+    sequence="10"
+  />
+
+  <menuitem
+    id="menu_ipopsa_talleres"
+    name="Talleres"
+    parent="menu_ipopsa_root"
+    action="action_ipopsa_taller"
+    groups="base.group_user"
+    sequence="20"
+  />
+</odoo>

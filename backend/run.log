@@ -1,0 +1,2 @@
+◇ injecting env (4) from .env // tip: ⌘ suppress logs { quiet: true }
+Backend corriendo en http://localhost:3001

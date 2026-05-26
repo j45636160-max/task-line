@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sync_class_user,sync.class user,model_sync_class,,1,1,1,1
+access_sync_assignment_user,sync.assignment user,model_sync_assignment,,1,1,1,1
+access_sync_module_user,sync.module user,model_sync_module,,1,1,1,1

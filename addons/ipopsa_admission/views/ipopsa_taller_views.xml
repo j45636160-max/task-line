@@ -1,0 +1,35 @@
+<odoo>
+  <record id="view_ipopsa_taller_tree" model="ir.ui.view">
+    <field name="name">ipopsa.taller.tree</field>
+    <field name="model">ipopsa.taller</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="maestro_id"/>
+        <field name="active"/>
+      </tree>
+    </field>
+  </record>
+
+  <record id="view_ipopsa_taller_form" model="ir.ui.view">
+    <field name="name">ipopsa.taller.form</field>
+    <field name="model">ipopsa.taller</field>
+    <field name="arch" type="xml">
+      <form string="Taller IPOPSA">
+        <sheet>
+          <group>
+            <field name="name"/>
+            <field name="maestro_id"/>
+            <field name="active"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <record id="action_ipopsa_taller" model="ir.actions.act_window">
+    <field name="name">Talleres</field>
+    <field name="res_model">ipopsa.taller</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+</odoo>

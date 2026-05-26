@@ -1,0 +1,34 @@
+{
+  "byClassId": {
+    "29": {
+      "class_code": "TLR-WOTMXV",
+      "teacher_name": "Mayra",
+      "teacher_user_id": 66,
+      "assigned_at": "2026-05-06T00:29:05.304Z"
+    },
+    "30": {
+      "class_code": "TLR-RSL3ML",
+      "teacher_name": "Miguel Cuevas",
+      "teacher_user_id": 67,
+      "assigned_at": "2026-05-06T00:30:26.517Z"
+    },
+    "31": {
+      "class_code": "TLR-6COHVA",
+      "teacher_name": "Leonardo",
+      "teacher_user_id": 65,
+      "assigned_at": "2026-05-06T00:31:09.848Z"
+    },
+    "32": {
+      "class_code": "TLR-W1CRP7",
+      "teacher_name": "Pamela",
+      "teacher_user_id": 61,
+      "assigned_at": "2026-05-06T00:32:42.335Z"
+    },
+    "33": {
+      "class_code": "TLR-CP9NPU",
+      "teacher_name": "Rachel",
+      "teacher_user_id": 60,
+      "assigned_at": "2026-05-06T00:33:54.060Z"
+    }
+  }
+}

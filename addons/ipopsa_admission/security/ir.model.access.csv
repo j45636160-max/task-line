@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ipopsa_taller_user,ipopsa.taller user,model_ipopsa_taller,base.group_user,1,0,0,0
+access_ipopsa_taller_manager,ipopsa.taller manager,model_ipopsa_taller,base.group_system,1,1,1,1
+access_ipopsa_taller_public_read,ipopsa.taller public read,model_ipopsa_taller,,1,0,0,0
+access_ipopsa_aplicacion_user,ipopsa.aplicacion user,model_ipopsa_aplicacion,base.group_user,1,0,0,0
+access_ipopsa_aplicacion_manager,ipopsa.aplicacion manager,model_ipopsa_aplicacion,base.group_system,1,1,1,1
+access_ipopsa_aplicacion_public_create,ipopsa.aplicacion public create,model_ipopsa_aplicacion,,1,0,1,0

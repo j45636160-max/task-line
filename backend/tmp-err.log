@@ -1,0 +1,10 @@
+[assignments.list] error: Error: unhashable type: 'list'
+    at callKw (C:\Users\kathe\OneDrive\Desktop\5TOF 2026-2027\Sync Lab\backend\services\odoo.js:47:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async listAssignments (C:\Users\kathe\OneDrive\Desktop\5TOF 2026-2027\Sync Lab\backend\services\odoo.js:1087:25)
+    at async C:\Users\kathe\OneDrive\Desktop\5TOF 2026-2027\Sync Lab\backend\routes\assignments.js:51:22
+[assignments.list] error: Error: unhashable type: 'list'
+    at callKw (C:\Users\kathe\OneDrive\Desktop\5TOF 2026-2027\Sync Lab\backend\services\odoo.js:47:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async listAssignments (C:\Users\kathe\OneDrive\Desktop\5TOF 2026-2027\Sync Lab\backend\services\odoo.js:1087:25)
+    at async C:\Users\kathe\OneDrive\Desktop\5TOF 2026-2027\Sync Lab\backend\routes\assignments.js:51:22

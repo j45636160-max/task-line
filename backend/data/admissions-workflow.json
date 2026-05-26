@@ -1,0 +1,1126 @@
+{
+  "admissions": [
+    {
+      "id": 1,
+      "odoo_application_id": null,
+      "nombre": "QA",
+      "apellido": "Backend",
+      "edad": 17,
+      "razones": "Prueba automatica",
+      "email": "qa_20260503132712@gmail.com",
+      "student_code": "#IP-AYZGVF",
+      "final_taller_id": null,
+      "created_at": "2026-05-03T17:27:13.813Z",
+      "updated_at": "2026-05-03T18:10:02.801Z",
+      "choices": [
+        {
+          "taller_id": 1,
+          "taller_name": "Taller 1",
+          "maestro_name": "",
+          "class_code": "CLASE-001",
+          "decision": "rejected",
+          "decided_at": "2026-05-03T18:10:02.801Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "rejected",
+          "to": "qa_20260503132712@gmail.com",
+          "subject": "Resultado de tu solicitud a talleres",
+          "sent": false,
+          "error": "mail.mail",
+          "created_at": "2026-05-03T18:10:03.730Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "odoo_application_id": 22,
+      "nombre": "La kathieee",
+      "apellido": "tukiti tukiti",
+      "edad": 17,
+      "razones": "porque si",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "#IP-FC1QYM",
+      "final_taller_id": null,
+      "created_at": "2026-05-03T17:33:09.881Z",
+      "updated_at": "2026-05-03T18:10:08.878Z",
+      "choices": [
+        {
+          "taller_id": 21,
+          "taller_name": "ay mi madre",
+          "maestro_name": "directo",
+          "class_code": "TLR-1U49PI",
+          "decision": "rejected",
+          "decided_at": "2026-05-03T18:10:08.878Z"
+        },
+        {
+          "taller_id": 25,
+          "taller_name": "Waoosss",
+          "maestro_name": "profesor",
+          "class_code": "TLR-7VARZO",
+          "decision": "rejected",
+          "decided_at": "2026-05-03T18:09:35.824Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "rejected",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "Resultado de tu solicitud a talleres",
+          "sent": false,
+          "error": "mail.mail",
+          "created_at": "2026-05-03T18:10:08.521Z"
+        },
+        {
+          "type": "rejected",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "Resultado de tu solicitud a talleres",
+          "sent": false,
+          "error": "mail.mail",
+          "created_at": "2026-05-03T18:10:09.719Z"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "odoo_application_id": 23,
+      "nombre": "kath",
+      "apellido": "lool",
+      "edad": 17,
+      "razones": "porq no",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "#IP-H6WTZQ",
+      "final_taller_id": null,
+      "created_at": "2026-05-03T18:08:33.885Z",
+      "updated_at": "2026-05-03T18:09:57.590Z",
+      "choices": [
+        {
+          "taller_id": 21,
+          "taller_name": "ay mi madre",
+          "maestro_name": "directo",
+          "class_code": "TLR-1U49PI",
+          "decision": "rejected",
+          "decided_at": "2026-05-03T18:09:54.910Z"
+        },
+        {
+          "taller_id": 23,
+          "taller_name": "ee",
+          "maestro_name": "directo",
+          "class_code": "TLR-7C4E9J",
+          "decision": "rejected",
+          "decided_at": "2026-05-03T18:09:57.590Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "rejected",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "Resultado de tu solicitud a talleres",
+          "sent": false,
+          "error": "mail.mail",
+          "created_at": "2026-05-03T18:09:57.118Z"
+        },
+        {
+          "type": "rejected",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "Resultado de tu solicitud a talleres",
+          "sent": false,
+          "error": "mail.mail",
+          "created_at": "2026-05-03T18:09:58.720Z"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "odoo_application_id": 24,
+      "nombre": "q pique",
+      "apellido": "papa dio",
+      "edad": 15,
+      "razones": "porque me gusta",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-5XV1RS",
+      "final_taller_id": 27,
+      "created_at": "2026-05-04T22:11:29.530Z",
+      "updated_at": "2026-05-04T22:12:24.376Z",
+      "choices": [
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "accepted",
+          "decided_at": "2026-05-04T22:12:24.376Z"
+        },
+        {
+          "taller_id": 28,
+          "taller_name": "NO NO NO",
+          "maestro_name": "La vaca lola",
+          "class_code": "TLR-0NQFLP",
+          "decision": "rejected",
+          "decided_at": "2026-05-04T22:11:57.806Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "kathhhszs707@gmail.com",
+          "subject": "Solicitud aprobada",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-04T22:12:28.430Z"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "odoo_application_id": 25,
+      "nombre": "k bbo",
+      "apellido": "bobolin",
+      "edad": 15,
+      "razones": "qwerty",
+      "email": "bobolin@gmail.com",
+      "student_code": "#IP-M0QL1I",
+      "final_taller_id": 27,
+      "created_at": "2026-05-04T22:36:22.910Z",
+      "updated_at": "2026-05-04T22:37:51.023Z",
+      "choices": [
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "accepted",
+          "decided_at": "2026-05-04T22:37:23.677Z"
+        },
+        {
+          "taller_id": 28,
+          "taller_name": "NO NO NO",
+          "maestro_name": "La vaca lola",
+          "class_code": "TLR-0NQFLP",
+          "decision": "rejected",
+          "decided_at": "2026-05-04T22:37:51.023Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "bobolin@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-04T22:37:54.676Z"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "odoo_application_id": 26,
+      "nombre": "bobo",
+      "apellido": "lin",
+      "edad": 15,
+      "razones": "eee",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-PVO1DR",
+      "final_taller_id": 28,
+      "created_at": "2026-05-04T22:39:25.136Z",
+      "updated_at": "2026-05-04T22:41:42.499Z",
+      "choices": [
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "accepted",
+          "decided_at": "2026-05-04T22:41:42.499Z"
+        },
+        {
+          "taller_id": 28,
+          "taller_name": "NO NO NO",
+          "maestro_name": "La vaca lola",
+          "class_code": "TLR-0NQFLP",
+          "decision": "accepted",
+          "decided_at": "2026-05-04T22:40:55.221Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "kathhhszs707@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-04T22:41:45.456Z"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "odoo_application_id": 27,
+      "nombre": "no",
+      "apellido": "no",
+      "edad": 18,
+      "razones": "dddd",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-W8JKD7",
+      "final_taller_id": 27,
+      "created_at": "2026-05-04T22:39:43.442Z",
+      "updated_at": "2026-05-04T22:41:35.884Z",
+      "choices": [
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "accepted",
+          "decided_at": "2026-05-04T22:41:35.884Z"
+        },
+        {
+          "taller_id": 28,
+          "taller_name": "NO NO NO",
+          "maestro_name": "La vaca lola",
+          "class_code": "TLR-0NQFLP",
+          "decision": "rejected",
+          "decided_at": "2026-05-04T22:41:00.823Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "kathhhszs707@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-04T22:41:39.216Z"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "odoo_application_id": 28,
+      "nombre": "si no",
+      "apellido": "no si",
+      "edad": 65,
+      "razones": "yyy",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-0HG46D",
+      "final_taller_id": null,
+      "created_at": "2026-05-04T22:40:07.889Z",
+      "updated_at": "2026-05-04T22:41:26.550Z",
+      "choices": [
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "rejected",
+          "decided_at": "2026-05-04T22:41:26.550Z"
+        },
+        {
+          "taller_id": 28,
+          "taller_name": "NO NO NO",
+          "maestro_name": "La vaca lola",
+          "class_code": "TLR-0NQFLP",
+          "decision": "rejected",
+          "decided_at": "2026-05-04T22:41:12.300Z"
+        }
+      ],
+      "notifications": {
+        "rejected": true,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "rejected",
+          "to": "kathhhszs707@gmail.com",
+          "subject": "Resultado de tu solicitud — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-04T22:41:30.054Z"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "odoo_application_id": 29,
+      "nombre": "sss",
+      "apellido": "sss",
+      "edad": 16,
+      "razones": "ss",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "#IP-H4FGNZ",
+      "final_taller_id": 27,
+      "created_at": "2026-05-05T13:10:39.422Z",
+      "updated_at": "2026-05-05T13:11:36.848Z",
+      "choices": [
+        {
+          "taller_id": 28,
+          "taller_name": "NO NO NO",
+          "maestro_name": "La vaca lola",
+          "class_code": "TLR-0NQFLP",
+          "decision": "accepted",
+          "decided_at": "2026-05-05T13:11:36.848Z"
+        },
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "accepted",
+          "decided_at": "2026-05-05T13:11:15.330Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-05T13:11:41.475Z"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "odoo_application_id": 30,
+      "nombre": "estudiante 1",
+      "apellido": "si",
+      "edad": 15,
+      "razones": "alskjdb",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "</p>",
+      "final_taller_id": 27,
+      "created_at": "2026-05-05T23:20:54.153Z",
+      "updated_at": "2026-05-05T23:21:08.569Z",
+      "choices": [
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "accepted",
+          "decided_at": "2026-05-05T23:21:08.567Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-05T23:21:12.806Z"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "odoo_application_id": 31,
+      "nombre": "estudiante SISI",
+      "apellido": "SI",
+      "edad": 17,
+      "razones": "asss",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "#IP-OGTJLH",
+      "final_taller_id": 27,
+      "created_at": "2026-05-05T23:22:28.915Z",
+      "updated_at": "2026-05-05T23:22:42.949Z",
+      "choices": [
+        {
+          "taller_id": 27,
+          "taller_name": "HEY HEY HEY",
+          "maestro_name": "profesor",
+          "class_code": "TLR-ZUUKNJ",
+          "decision": "accepted",
+          "decided_at": "2026-05-05T23:22:42.949Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-05T23:22:46.770Z"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "odoo_application_id": 32,
+      "nombre": "Gabriel Elias",
+      "apellido": "Alcala",
+      "edad": 16,
+      "razones": "Esta es una escuela de muy buena reputacion, quisiera ejercer una tecnica aqui para proximamente seguir con la carrera.",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-SASOAI",
+      "final_taller_id": 30,
+      "created_at": "2026-05-06T00:39:56.648Z",
+      "updated_at": "2026-05-06T00:47:50.362Z",
+      "choices": [
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:47:50.362Z"
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:45:28.062Z"
+        },
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T00:45:56.909Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "kathhhszs707@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-06T00:47:54.943Z"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "odoo_application_id": 33,
+      "nombre": "Winnyviel",
+      "apellido": "Bello Cepeda",
+      "edad": 15,
+      "razones": "porq si",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-ZOHCUM",
+      "final_taller_id": 29,
+      "created_at": "2026-05-06T00:40:22.892Z",
+      "updated_at": "2026-05-06T00:45:53.039Z",
+      "choices": [
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:45:53.039Z"
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T00:45:26.785Z"
+        },
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "pending",
+          "decided_at": null
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": []
+    },
+    {
+      "id": 14,
+      "odoo_application_id": 34,
+      "nombre": "Deuli",
+      "apellido": "Cruz",
+      "edad": 15,
+      "razones": "porq no",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-UZV4VF",
+      "final_taller_id": 30,
+      "created_at": "2026-05-06T00:40:44.092Z",
+      "updated_at": "2026-05-06T00:46:19.860Z",
+      "choices": [
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:45:24.167Z"
+        },
+        {
+          "taller_id": 32,
+          "taller_name": "Electricidad",
+          "maestro_name": "Pamela",
+          "class_code": "TLR-W1CRP7",
+          "decision": "pending",
+          "decided_at": null
+        },
+        {
+          "taller_id": 33,
+          "taller_name": "Artes graficas",
+          "maestro_name": "Rachel",
+          "class_code": "TLR-CP9NPU",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:46:19.860Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": []
+    },
+    {
+      "id": 15,
+      "odoo_application_id": 35,
+      "nombre": "Katherine",
+      "apellido": "Cuesta",
+      "edad": 15,
+      "razones": "Me obligaron",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-28FMEP",
+      "final_taller_id": 29,
+      "created_at": "2026-05-06T00:41:05.933Z",
+      "updated_at": "2026-05-06T00:45:50.824Z",
+      "choices": [
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T00:45:21.748Z"
+        },
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "pending",
+          "decided_at": null
+        },
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:45:50.824Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": []
+    },
+    {
+      "id": 16,
+      "odoo_application_id": 36,
+      "nombre": "Enyel",
+      "apellido": "Diaz",
+      "edad": 16,
+      "razones": "bc yes.",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-O3K20Z",
+      "final_taller_id": null,
+      "created_at": "2026-05-06T00:41:36.077Z",
+      "updated_at": "2026-05-06T00:45:18.602Z",
+      "choices": [
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T00:45:18.602Z"
+        },
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "pending",
+          "decided_at": null
+        },
+        {
+          "taller_id": 32,
+          "taller_name": "Electricidad",
+          "maestro_name": "Pamela",
+          "class_code": "TLR-W1CRP7",
+          "decision": "pending",
+          "decided_at": null
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": []
+    },
+    {
+      "id": 17,
+      "odoo_application_id": 37,
+      "nombre": "Armando",
+      "apellido": "Felix",
+      "edad": 15,
+      "razones": "Bc Enyel is here.",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-RQCM6Y",
+      "final_taller_id": 30,
+      "created_at": "2026-05-06T00:42:06.582Z",
+      "updated_at": "2026-05-06T00:46:17.930Z",
+      "choices": [
+        {
+          "taller_id": 32,
+          "taller_name": "Electricidad",
+          "maestro_name": "Pamela",
+          "class_code": "TLR-W1CRP7",
+          "decision": "pending",
+          "decided_at": null
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:45:13.462Z"
+        },
+        {
+          "taller_id": 33,
+          "taller_name": "Artes graficas",
+          "maestro_name": "Rachel",
+          "class_code": "TLR-CP9NPU",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:46:17.930Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": []
+    },
+    {
+      "id": 18,
+      "odoo_application_id": 38,
+      "nombre": "Justin",
+      "apellido": "Felix",
+      "edad": 16,
+      "razones": "Bc me gusta la PROGRAMATIONNNUHHH.",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-QFE5N8",
+      "final_taller_id": 30,
+      "created_at": "2026-05-06T00:43:20.041Z",
+      "updated_at": "2026-05-06T00:47:42.266Z",
+      "choices": [
+        {
+          "taller_id": 33,
+          "taller_name": "Artes graficas",
+          "maestro_name": "Rachel",
+          "class_code": "TLR-CP9NPU",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T00:46:14.994Z"
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T00:45:00.428Z"
+        },
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T00:47:42.266Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "kathhhszs707@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-06T00:47:47.788Z"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "odoo_application_id": 39,
+      "nombre": "Pruebilla",
+      "apellido": "q si",
+      "edad": 15,
+      "razones": "asd",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "#IP-L2IIL0",
+      "final_taller_id": null,
+      "created_at": "2026-05-06T21:43:05.337Z",
+      "updated_at": "2026-05-06T21:43:05.337Z",
+      "choices": [
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "pending",
+          "decided_at": null
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "pending",
+          "decided_at": null
+        },
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "pending",
+          "decided_at": null
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": []
+    },
+    {
+      "id": 20,
+      "odoo_application_id": 40,
+      "nombre": "Pruebilla",
+      "apellido": "q si",
+      "edad": 15,
+      "razones": "aa",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "#IP-FK4GWD",
+      "final_taller_id": 31,
+      "created_at": "2026-05-06T21:43:47.576Z",
+      "updated_at": "2026-05-06T21:45:41.569Z",
+      "choices": [
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T21:45:41.569Z"
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "rejected",
+          "decided_at": "2026-05-06T21:45:28.498Z"
+        },
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "accepted",
+          "decided_at": "2026-05-06T21:45:06.509Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-06T21:45:44.328Z"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "odoo_application_id": 41,
+      "nombre": "Llena de odio",
+      "apellido": "o si",
+      "edad": 13,
+      "razones": "jj",
+      "email": "katherinecuestaweb@gmail.com",
+      "student_code": "#IP-T0K4AZ",
+      "final_taller_id": 31,
+      "created_at": "2026-05-14T03:52:10.311Z",
+      "updated_at": "2026-05-14T03:53:13.969Z",
+      "choices": [
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "accepted",
+          "decided_at": "2026-05-14T03:53:02.462Z"
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "rejected",
+          "decided_at": "2026-05-14T03:53:13.969Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "katherinecuestaweb@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-14T03:53:16.882Z"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "odoo_application_id": 42,
+      "nombre": "OFC",
+      "apellido": "yes",
+      "edad": 16,
+      "razones": "1",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-LY5FJ4",
+      "final_taller_id": null,
+      "created_at": "2026-05-21T03:50:15.268Z",
+      "updated_at": "2026-05-21T03:50:15.268Z",
+      "choices": [
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "pending",
+          "decided_at": null
+        },
+        {
+          "taller_id": 32,
+          "taller_name": "Electricidad",
+          "maestro_name": "Pamela",
+          "class_code": "TLR-W1CRP7",
+          "decision": "pending",
+          "decided_at": null
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": false,
+        "choice_required": false
+      },
+      "email_log": []
+    },
+    {
+      "id": 23,
+      "odoo_application_id": 43,
+      "nombre": "q",
+      "apellido": "vea",
+      "edad": 16,
+      "razones": "444",
+      "email": "kathhhszs707@gmail.com",
+      "student_code": "#IP-D6LMU9",
+      "final_taller_id": 31,
+      "created_at": "2026-05-21T03:54:21.314Z",
+      "updated_at": "2026-05-21T03:55:09.937Z",
+      "choices": [
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "accepted",
+          "decided_at": "2026-05-21T03:54:41.753Z"
+        },
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "rejected",
+          "decided_at": "2026-05-21T03:55:09.937Z"
+        },
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "rejected",
+          "decided_at": "2026-05-21T03:54:57.232Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "kathhhszs707@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-21T03:55:15.378Z"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "odoo_application_id": 44,
+      "nombre": "OFC",
+      "apellido": "SO",
+      "edad": 15,
+      "razones": "s",
+      "email": "thekatzzsz@gmail.com",
+      "student_code": "#IP-YX6VGI",
+      "final_taller_id": 31,
+      "created_at": "2026-05-21T04:01:31.855Z",
+      "updated_at": "2026-05-21T04:02:21.077Z",
+      "choices": [
+        {
+          "taller_id": 30,
+          "taller_name": "Programacion",
+          "maestro_name": "Miguel Cuevas",
+          "class_code": "TLR-RSL3ML",
+          "decision": "rejected",
+          "decided_at": "2026-05-21T04:01:48.057Z"
+        },
+        {
+          "taller_id": 29,
+          "taller_name": "Artes visuales",
+          "maestro_name": "Mayra",
+          "class_code": "TLR-WOTMXV",
+          "decision": "rejected",
+          "decided_at": "2026-05-21T04:02:03.785Z"
+        },
+        {
+          "taller_id": 31,
+          "taller_name": "Musica",
+          "maestro_name": "Leonardo",
+          "class_code": "TLR-6COHVA",
+          "decision": "accepted",
+          "decided_at": "2026-05-21T04:02:21.077Z"
+        }
+      ],
+      "notifications": {
+        "rejected": false,
+        "accepted": true,
+        "choice_required": false
+      },
+      "email_log": [
+        {
+          "type": "accepted",
+          "to": "thekatzzsz@gmail.com",
+          "subject": "¡Tu solicitud fue aprobada! — Task Line",
+          "sent": true,
+          "error": "",
+          "created_at": "2026-05-21T04:02:24.534Z"
+        }
+      ]
+    }
+  ],
+  "nextId": 25
+}
