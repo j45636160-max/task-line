@@ -1,10 +1,10 @@
 # Sync Lab
 
 ## Nombre del Proyecto
-Sync Lab - Plataforma de Gestión Académica de Proyectos
+TaskLine- Plataforma de Gestión Académica de Proyectos
 
 ## Descripción del Proyecto
-Sync Lab es una plataforma web para la gestión académica de proyectos, diseñada para estudiantes, docentes y directores. Integra un frontend React/Vite con un backend Express/Node.js y una capa de servicios que consume datos desde Odoo y almacena información de trabajo colaborativo, entregables, rubricas, seguimiento de fases y evaluaciones.
+TaskLine es una plataforma web para la gestión académica de proyectos, diseñada para estudiantes, docentes y directores. Integra un frontend React/Vite con un backend Express/Node.js y una capa de servicios que consume datos desde Odoo y almacena información de trabajo colaborativo, entregables, rubricas, seguimiento de fases y evaluaciones.
 
 ## Tecnologías Utilizadas
 - Frontend: React 19, Vite, React Router, Tailwind CSS
